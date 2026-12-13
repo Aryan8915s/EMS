@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #fff;
+  background-color: #111;
+}
+
+#taskList::-webkit-scrollbar {
+  display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Login screen – blue/purple gradient canvas with a frosted glass card */
+/* ------------------------------------------------------------------ */
+
+.login-canvas {
+  isolation: isolate;
+  background:
+    radial-gradient(120% 120% at 8% 10%, #2621ff 0%, rgba(38, 33, 255, 0) 55%),
+    radial-gradient(120% 120% at 92% 18%, #b06bff 0%, rgba(176, 107, 255, 0) 60%),
+    radial-gradient(100% 100% at 78% 92%, #7a3fe0 0%, rgba(122, 63, 224, 0) 62%),
+    linear-gradient(118deg, #1713d8 0%, #3f2ae8 34%, #6f46ee 62%, #9c7cf2 100%);
+}
+
+.login-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(60px);
+  opacity: 0.9;
+  mix-blend-mode: screen;
+}
+
+.login-blob--blue {
+  left: -18%;
+  top: -22%;
+  width: 55%;
+  height: 110%;
+  background: radial-gradient(circle at 45% 45%, rgba(130, 160, 255, 0.95), rgba(40, 40, 255, 0) 68%);
+}
+
+.login-blob--purple {
+  right: -14%;
+  top: -18%;
+  width: 52%;
+  height: 95%;
+  background: radial-gradient(circle at 55% 45%, rgba(225, 185, 255, 0.9), rgba(150, 90, 255, 0) 68%);
+}
+
+.login-blob--light {
+  left: 8%;
+  bottom: -28%;
+  width: 70%;
+  height: 70%;
+  filter: blur(70px);
+  background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0) 70%);
+}
+
+.login-blob--deep {
+  right: -6%;
+  bottom: -24%;
+  width: 48%;
+  height: 75%;
+  background: radial-gradient(circle at 50% 50%, rgba(55, 30, 190, 0.9), rgba(55, 30, 190, 0) 70%);
+}
+
+/* Soft silk-like light streaks across the gradient */
+.login-ribbon {
+  position: absolute;
+  inset: -35% -12%;
+  transform: rotate(-10deg);
+  filter: blur(46px);
+  mix-blend-mode: screen;
+  background: conic-gradient(
+    from 200deg at 32% 42%,
+    transparent 0deg,
+    rgba(255, 255, 255, 0.32) 38deg,
+    rgba(255, 255, 255, 0) 92deg,
+    rgba(180, 150, 255, 0.5) 160deg,
+    rgba(120, 90, 255, 0) 230deg,
+    rgba(255, 255, 255, 0.22) 300deg,
+    transparent 360deg
+  );
+}
