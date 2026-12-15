@@ -51,7 +51,7 @@ const Login = ({ handleLogin }) => {
       </svg>
 
       {/* Gradient canvas card */}
-      <div className="login-canvas relative flex w-full max-w-[1180px] items-center justify-center overflow-hidden rounded-[30px] px-4 py-24 shadow-[0_40px_90px_-30px_rgba(25,22,213,0.6)] sm:rounded-[44px] sm:px-6 lg:h-[min(87vh,780px)] lg:py-0">
+      <div className="login-canvas relative flex w-full max-w-295 items-center justify-center overflow-hidden rounded-[30px] px-4 py-24 shadow-[0_40px_90px_-30px_rgba(25,22,213,0.6)] sm:rounded-[44px] sm:px-6 lg:h-[min(87vh,780px)] lg:py-0">
         {/* Gradient / silk art */}
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <div className="login-blob login-blob--blue" />
@@ -74,7 +74,7 @@ const Login = ({ handleLogin }) => {
             <span className="text-[15px] font-semibold tracking-[0.35em]">EMS</span>
           </div>
 
-          <button
+          {/* <button
             type="button"
             className="group flex items-center gap-2 text-[12px] font-medium tracking-[0.25em] text-white/90 transition hover:text-white"
           >
@@ -84,11 +84,11 @@ const Login = ({ handleLogin }) => {
               <span className="h-[1.5px] w-4 rounded bg-white/90" />
             </span>
             MENU
-          </button>
+          </button> */}
         </div>
 
         {/* Frosted glass form panel */}
-        <div className="relative z-10 w-full max-w-[400px] rounded-[22px] border border-white/25 bg-white/10 px-6 py-7 shadow-[0_24px_60px_-20px_rgba(10,0,60,0.6)] backdrop-blur-2xl sm:px-8 sm:py-8">
+        <div className="relative z-10 w-full max-w-100 rounded-[22px] border border-white/25 bg-white/10 px-6 py-7 shadow-[0_24px_60px_-20px_rgba(10,0,60,0.6)] backdrop-blur-2xl sm:px-8 sm:py-8">
           <div className="text-center">
             <h1 className="text-[26px] font-medium tracking-[0.22em] text-white">LOGIN</h1>
             <p className="mt-1 text-[12px] text-white/70">Enter your credentials to login</p>
@@ -170,9 +170,9 @@ const Login = ({ handleLogin }) => {
                 </span>
                 Remember me
               </label>
-              <button type="button" className="underline-offset-2 transition hover:text-white hover:underline">
+              {/* <button type="button" className="underline-offset-2 transition hover:text-white hover:underline">
                 Forgot Password?
-              </button>
+              </button> */}
             </div>
 
             <button
@@ -184,12 +184,12 @@ const Login = ({ handleLogin }) => {
             </button>
           </form>
 
-          <p className="mt-5 text-center text-[11.5px] text-white/70">
+          {/* <p className="mt-5 text-center text-[11.5px] text-white/70">
             Don&apos;t have an account?{" "}
             <button type="button" className="font-medium text-white underline underline-offset-2 transition hover:text-white/90">
               Register
             </button>
-          </p>
+          </p> */}
         </div>
       </div>
     </div>
